@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Also the monochrome layer. The launcher shows the middle 72 of 108 dp, so 2/3 scale matches the 1024 px artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group
+        android:pivotX="512"
+        android:pivotY="512"
+        android:scaleX="0.6667"
+        android:scaleY="0.6667">
+        <path
+            android:fillColor="#1C1E21"
+            android:pathData="M220 292a72 72 0 1 0 144 0a72 72 0 1 0 -144 0zM440 292a72 72 0 1 0 144 0a72 72 0 1 0 -144 0zM220 512a72 72 0 1 0 144 0a72 72 0 1 0 -144 0zM440 512a72 72 0 1 0 144 0a72 72 0 1 0 -144 0zM660 512a72 72 0 1 0 144 0a72 72 0 1 0 -144 0zM220 732a72 72 0 1 0 144 0a72 72 0 1 0 -144 0zM440 732a72 72 0 1 0 144 0a72 72 0 1 0 -144 0zM660 732a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z" />
+        <path
+            android:pathData="M668 356L800 224M696 220L804 220L804 328"
+            android:strokeWidth="56"
+            android:strokeColor="#1C1E21"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

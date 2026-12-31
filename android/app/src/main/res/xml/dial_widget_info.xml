@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 320 x 310 dp keeps every key at least 48 dp (4 rows of 48, 3 gaps of 8, 60 + 10 top row, 12 padding). -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_description"
+    android:initialLayout="@layout/dial_widget"
+    android:minWidth="320dp"
+    android:minHeight="310dp"
+    android:minResizeWidth="320dp"
+    android:minResizeHeight="310dp"
+    android:previewLayout="@layout/dial_widget"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

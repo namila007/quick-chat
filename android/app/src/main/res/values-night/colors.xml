@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas">#000000</color>
+    <color name="surface">#1C1E21</color>
+    <color name="ink">#FFFFFF</color>
+    <color name="ink_muted">#B0B0B0</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quick Chat</string>
+    <string name="widget_label">Quick Chat</string>
+    <string name="widget_description">Type a phone number and open its chat without saving a contact.</string>
+    <string name="key_clear">Clear</string>
+    <string name="open">Open</string>
+    <string name="hint">Country code and number</string>
+    <string name="cd_delete">Delete last digit</string>
+    <string name="cd_clear">Clear number</string>
+    <string name="cd_number_empty">Phone number, empty. Opens the app to type it.</string>
+    <string name="cd_number">Phone number %1$s. Opens the app to edit it.</string>
+    <string name="cd_open_on">Open chat</string>
+    <string name="cd_open_off">Open chat, unavailable. Enter at least 7 digits.</string>
+</resources>

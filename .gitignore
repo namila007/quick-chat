@@ -1,0 +1,21 @@
+.DS_Store
+.remember/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.iml
+.idea/
+.vscode/
+.atom/
+.metadata
+pubspec_overrides.yaml
+*.swp
+
+# Local planning notes and design originals
+/plan/
