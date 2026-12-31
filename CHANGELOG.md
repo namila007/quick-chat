@@ -2,7 +2,7 @@
 
 All notable changes to Quick Chat are documented here.
 
-## [Unreleased]
+## [0.0.1] - 2026-12-31
 
 ### Features
 
