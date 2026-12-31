@@ -57,7 +57,7 @@ To build an APK, which lands in `build/app/outputs/flutter-apk/`:
 flutter build apk --release
 ```
 
-Release builds are signed with the debug key for now. Set up your own signing key before publishing.
+Release builds are signed with the key described in `android/key.properties` (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`), which is never committed. Without that file they fall back to the debug key, so don't publish those.
 
 ## Tests
 
