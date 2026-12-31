@@ -72,6 +72,25 @@ The widget's number rules are in Kotlin and have their own tests:
 cd android && ./gradlew :app:testDebugUnitTest
 ```
 
+## Changelog
+
+[CHANGELOG.md](CHANGELOG.md) is generated from commit messages by [git-cliff](https://github.com/orhun/git-cliff) (`brew install git-cliff`), so don't edit it by hand. Commits follow [Conventional Commits](https://www.conventionalcommits.org): `feat`, `fix`, `perf` and breaking changes are listed, everything else is left out.
+
+To refresh it:
+
+```bash
+git-cliff -o CHANGELOG.md
+```
+
+For a release, set the version in `pubspec.yaml`, then:
+
+```bash
+git-cliff --tag v0.2.0 -o CHANGELOG.md
+git add pubspec.yaml CHANGELOG.md
+git commit -m "chore: release v0.2.0"
+git tag v0.2.0
+```
+
 ## Code layout
 
 | Path | What is there |
